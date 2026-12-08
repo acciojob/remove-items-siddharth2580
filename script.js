@@ -3,6 +3,6 @@ const removeBtn = document.querySelector('input[type="button"][value="Select and
 
 removeBtn.addEventListener("click", () => {
   if (selectElement && selectElement.selectedIndex !== -1) {
-    selectElement.remove(selectElement.selectedIndex);
+    selectElement.options.remove(selectElement.selectedIndex);
   }
 });
